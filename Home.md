@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|
 |A1|PageHeader widget|NA|xyf|12.10||
 |A2|TabView widget|NA|xyf|12.10||
-|A3|Carousel widget|NA|xyf|12.10||
+|A3|把Carousel页面代码挪到widget里去|NA|xyf|12.10||
 |A4|ExtendedCarousel|NA|xyf|12.10||
 |A5|ListView|NA|xyf|12.13||
 |A6|PagedTable|NA|xyf|12.13||
